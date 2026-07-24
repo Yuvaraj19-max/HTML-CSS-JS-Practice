@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    box-sizing: border-box; 
+}
+#container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 10px;
+    height: 100vh;
+    width: 100%;
+}
+div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: black;
+    border-radius: 40px;
+    padding: 40px;
+}
+.one{
+    background-color: lightblue;
+    grid-column: 1 / 5;
+}
+.two{
+    background-color: lightcoral;
+        grid-row: 2 / 4;
+}
+.three{
+    background-color: lightgreen;
+        grid-column: 2 / 4;
+        grid-row: 2 / 4;
+}
+.four{
+    background-color: lightpink;
+        grid-column: 4 / 5;
+        grid-row: 2 / 4;
+}
+.five{
+    background-color: lightgray;
+    grid-column: 1 / 5;
+}

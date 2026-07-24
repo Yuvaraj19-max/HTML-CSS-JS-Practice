@@ -1,0 +1,26 @@
+/* id */
+#special{
+    color: red;
+    background-color: yellow;
+}
+/* class */
+.items{
+    color:blue;
+    background-color: lightblue;
+}
+/* tagname */
+img{
+    height:300px;
+    width:450px;
+}
+/* grouping */
+#how,
+#something,
+.anything{
+color:brown;
+background-color: tomato;
+}
+*{
+    color:white;
+    background-color:purple;
+}

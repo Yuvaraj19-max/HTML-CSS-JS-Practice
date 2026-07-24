@@ -1,0 +1,29 @@
+ #box{
+    height: 300px;
+    width: 250px;
+    background-color: red;
+    border: 5px solid black;
+
+    overflow: visible;
+    overflow: hidden;
+    overflow: scroll;
+    overflow: auto;
+
+    overflow-x: scroll;
+    overflow-y: hidden;
+
+ } 
+#frame{
+    height: 300px;
+    width: 250px;
+    background-color: white;
+    border: 5px solid black;
+
+    overflow: visible;
+    overflow: hidden;
+    overflow: scroll;
+    overflow: auto;
+
+    overflow-x: scroll;
+    overflow-y: auto;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Froms</title>
+    <link rel="stylesheet" href="./Style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <section class="forms">
+      <form >
+        <h2>Registration form 🤩</h2>
+        <div  class="form-group">
+          <label for="name">Name:</label>
+          <input type="text" id="name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="text" id="email">
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone">
+        </div>
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <input type="password" id="password">
+          <i class="fa-solid fa-eye eye" id="P_eye"></i>
+        </div>
+        <div class="form-group">
+          <label for="cpassword">Confirm password:</label>
+          <input type="password" id="cpassword">
+          <i class="fa-solid fa-eye eye" id="Cp_eye"></i>
+        </div>
+        <p id="error-info"></p>
+        <input type="submit" value="Register" >
+      </form>
+    </section>
+    <script src="./Script.js"></script>
+</body>
+</html>

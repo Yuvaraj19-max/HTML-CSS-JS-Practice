@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+/* 
+#parent{
+    height: 600px;
+    background-color: maroon;
+}
+
+#absolute{
+    height: 200px;
+    background-color: black;
+    width: 500px;
+}
+
+#relative{
+    height: 200px;
+    background-color: blue;
+    width: 30%;
+} */
+
+/* vh-vw */
+/* #container{
+    border: 5px solid black;
+    background-color: red;
+    height: 100vh;
+    width: 60vw;
+} */
+
+ /* em */
+body{
+    font-size: 20px;
+ }
+p{
+    font-size: 3em;
+}
+/* rem */
+html{
+    font-size: 2px;
+}
+main{
+    font-size: 15rem;
+}

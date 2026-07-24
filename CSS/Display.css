@@ -1,0 +1,44 @@
+/* h1{
+    border:2px solid red;
+    display: inline ;
+    height: 100px;
+    width: 600px;
+    margin: 50px;
+    padding: 15px;
+}
+
+b{
+    border: 2px solid yellow;
+    display: block;
+    height: 100px;
+    width: 400px;
+    margin: 50px;
+    padding: 15px;
+}
+
+div{
+    height: 200px;
+    width: 200px;
+    border: 5px solid red;
+    display: inline-block;
+} */
+
+section{
+    height: 200px;
+    width: 200px;
+    border: 15px solid black;
+    display: block;
+}
+
+#one{
+    background-color: red;
+}
+#two{
+    background-color: green;
+    /* display: none; */
+    visibility: hidden;
+}
+#three{
+    background-color: blue;
+
+}

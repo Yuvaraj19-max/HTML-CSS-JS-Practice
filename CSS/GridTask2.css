@@ -1,0 +1,46 @@
+*{
+    margin:0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    width: 100%;
+    /* border: 10px solid black; */
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(3,1fr);
+    gap: 20px;
+    padding: 10px;
+
+}
+div{
+/* border: 2px solid black; */
+border-radius: 20px;
+}
+#red{
+    background-color: red;
+    grid-row: 1/4;
+}
+#green{
+    background-color: green;
+    grid-column: 2/4;
+}
+#brown{
+    background-color: brown;
+}
+#aqua{
+    background-color: aqua;
+}
+#pink{
+    background-color: pink;
+}
+#pruple{
+    background-color: purple;
+    grid-area: 2/4/4/4;
+}
+#orange{
+    background-color: orange;
+}
+#yellow{
+    background-color: yellow;
+}

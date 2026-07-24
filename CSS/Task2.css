@@ -1,0 +1,54 @@
+body{
+    margin: 0px;
+    background-color: orange;
+}
+
+#continer{
+    height: 400px;
+    width: 600px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    background-color: white;
+    /* border: 1px solid black; */
+    border-radius: 10%;
+    position:absolute;
+    top: 130px;
+    left: 430px;
+    
+}
+#continer img{
+    margin: 20px;
+    border-radius: 10%;
+}
+[alt="coco cola"]{
+    height: 350px;
+    width: 250px;
+    position: absolute;
+    top: 40px;
+    left: -0px;
+    z-index: 1;
+}
+[alt="burger"]{
+    height: 350px;
+    width: 350px;
+    position: relative;
+    top: 80px;
+    left: 100px;
+    right: 50px;
+    z-index: 2;
+}
+[alt="fries"]{
+    height: 350px;
+    width: 250px;
+    position: absolute;
+    top: 30px;
+    left: 300px;
+    z-index: 1;
+}
+[alt="kfc logo"]{
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 10px;
+    left: 210px;
+    z-index: 3;
+}

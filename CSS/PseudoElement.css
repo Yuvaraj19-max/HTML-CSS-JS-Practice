@@ -1,0 +1,44 @@
+/* First-letter */
+p::first-letter{
+    color:white;
+    background-color: red;
+    font-size:30px;
+}
+/* first-line */
+p::first-line{
+    color:white;
+    background-color: hotpink;
+}
+/* before*/
+p::before{
+    content:"😋😋";
+}
+/* after */
+p::after{
+    content:"😁";
+}
+/* placeholder */
+input::placeholder{
+    color:brown;
+}
+/* selection */
+p::selection{
+    color:white;
+    background-color: olive;
+}
+/* marker */
+li::marker{
+    color:blue;
+}
+ol>li:first-child::marker{
+    content:"👋";
+}
+ol>li:nth-child(2)::marker{
+    content: "😃";
+}
+ol>li:nth-child(3)::marker{
+    content: "😤";
+}
+ol>li:last-child::marker{
+    content:"😍";
+}

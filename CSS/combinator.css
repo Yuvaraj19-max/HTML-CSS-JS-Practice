@@ -1,0 +1,110 @@
+/* Descendent section */
+/* section p{ 
+    color:white;
+    background-color: red;
+} */ 
+ 
+ /* section h1 {
+    color:white;
+    background-color: orange;
+ } */
+
+  /* section div{
+    color:white;
+    background-color: blue;
+  } */
+   
+  /* div p{
+    color:white;
+    background-color: green;
+  } */
+
+   /* div h1{
+    color:white;
+    background-color: pink;
+   } */
+
+    /* child section */
+
+    /* section>h1{
+        color:aliceblue;
+        background-color: red;
+    } */
+
+     /* section>p{
+        color:white;
+        background-color: blue;
+     } */
+
+      /* section > div{
+        color:white;
+        background-color: yellow;
+      } */
+
+       /* div>h1{
+        color:white;
+        background-color: green;
+       } */
+
+        /* div>p{
+            color:white;
+            background-color: goldenrod;
+        } */ 
+
+ /* Adjacent siblingd section */
+
+ /* p+h1 {
+    color:white;
+    background-color:chartreuse;
+ } */
+
+  /* h1+p{
+    color:white;
+    background-color: chocolate;
+  } */
+
+   /* p+p{
+    color:white;
+    background-color: lime;
+   } */
+
+    /* h1+div{
+        color:white;
+        background-color: olive;
+    } */
+
+/* p+div{
+    color:white;
+    background-color: darkblue;
+} */
+
+ /* genreal sibling section */
+
+/* p~h1{
+    color:white;
+    background-color: red;
+} */
+
+ /* h1~p{
+    color:white;
+    background-color: olivedrab;
+ } */
+
+  /* p~p{
+    color:white;
+    background-color: pink;
+  } */
+
+   /* p~div{
+    color:white;
+    background-color: blueviolet;
+   } */
+
+    /* h1~div{
+        color:white;
+        background-color: yellowgreen;
+    } */
+
+
+
+                

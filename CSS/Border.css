@@ -1,0 +1,41 @@
+h1{
+    border-width: 5px;
+    border-top-width: 5px;
+    border-left-width: 10px;
+    border-bottom-width: 20px;
+    border-style: none;
+    border-style: solid;
+    border-style: dashed;
+    border-style: dotted;
+    border-style: double;
+    border-style: groove;
+    border-style: ridge;
+    border-top-style: solid;
+    border-left-style: dashed;
+    border-bottom-style: dotted;        
+    border-right-style: double;
+    border-color: blue;
+    border-color: green;
+    border-top-color: coral;
+    border-right-color: crimson;
+    border-bottom-color: darkgreen;
+    border-left-color: darkblue;
+
+    border: 10px solid pink;
+}
+ #box{
+    height:200px;
+    width:200px;
+    border:10px solid red;
+    border-radius:30px;
+
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 40px;
+ }
+
+#box:hover{
+    border-radius: 50%;
+}
+

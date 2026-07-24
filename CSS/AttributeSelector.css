@@ -1,0 +1,25 @@
+/* [Attribute] */
+[type]{
+    color: white;
+    background-color: blueviolet;
+
+}
+[href]{
+    color: green;
+}
+
+/* [Attribute="value"] */
+[alt="Krishna"]{
+    color: blue;
+}
+[alt="Sandhya"]{
+    color: red;
+}
+[alt="Aniketh"]{
+    color: lawngreen;
+}
+
+/* Interview */
+[web="Dev"]{
+    background-color: red;
+}

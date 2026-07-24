@@ -1,0 +1,56 @@
+a{
+    text-decoration-line: none;
+}
+p{
+    text-decoration-line: none;
+    text-decoration-line: overline;
+    text-decoration-line: line-through;
+    text-decoration-line: underline;
+
+    text-decoration-thickness: 1px;
+
+    text-decoration-style: solid;
+    text-decoration-style: dashed;
+    text-decoration-style: dotted;
+    text-decoration-style: double;
+    text-decoration-style: wavy;
+
+    text-decoration-color: red;
+    text-decoration-color:rgb(0,255,0);
+    text-decoration-color:rgba(150,25,230,4.5);
+    text-decoration-color: #f02;
+
+    text-decoration: underline 1px wavy #f02;
+
+    text-indent: 2px;
+
+    text-transform: lowercase;
+    text-transform: uppercase;
+    text-transform: capitalize;
+
+    word-spacing: normal;
+    word-spacing: 1px;
+
+    letter-spacing:normal;
+    letter-spacing:1px;
+
+    line-height:normal;
+    line-height: 20px;
+
+    text-align: start;
+    text-align: left;
+    text-align: center;
+    text-align: right;
+    text-align: justify;
+
+
+    text-align-last: left;
+    text-align-last: center;
+    text-align-last: right;
+    text-align-last: justify;
+
+    text-shadow: 2px 2px 3px brown;
+
+
+
+}

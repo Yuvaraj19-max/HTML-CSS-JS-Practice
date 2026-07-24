@@ -1,0 +1,21 @@
+*{
+margin: 0;
+box-sizing: border-box;
+}
+#box{
+    height: 200px;
+    width: 200px;
+    background-color: brown;
+    margin: 200px 600px;
+    box-shadow: 10px 10px 0px 0px red,
+    -10px -10px 0px 0px red,
+    20px 20px 10px 0px red,
+    -20px -20px 10px 0px red ,
+    30px 30px 0px 0px red,
+    -30px -30px 0px 0px red ;
+    box-shadow: 0px 0px 0px 1cap red,
+                0px 0px 0px 2cap green,
+                0px 0px 0px 30px blue,
+                0px 0px 0px 40px yellow;
+
+}

@@ -1,0 +1,56 @@
+/* hover */
+h1:hover{
+    color: white;
+    background-color: red;
+}
+
+#btn:hover{
+    color:white;
+    background-color: lime;
+}
+/* focus */
+input:focus{
+    color:white;
+    background-color: darkblue;
+}
+/* active */
+a:active{
+    color:white;
+    background-color: goldenrod;
+}
+/* visited */
+a:visited{
+    color:chocolate;
+}
+/* fist child */
+/* div>p:first-child{
+    color: white;
+    background-color: brown;
+}
+/* last child */
+/* div>p:last-child{
+    color:white;
+    background-color: blue;
+} */
+ /* nth child */
+ /* div>p:nth-child(2n){
+    color: white;
+    background-color: darkred;
+ } */
+/* div>p:nth-child(odd){
+    color:white;
+    background-color: darkviolet;
+} */
+ div>p:nth-child(even){
+    color:white;
+    background-color: pink;
+ }
+ /* checked */
+ input:checked+label{
+    color: orange;
+ }
+ /* !:NOt() */
+ li:not(.ignored){
+    color:aliceblue;
+    background-color: brown;
+ }

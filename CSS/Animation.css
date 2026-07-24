@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: lightblue;
+}
+/* .container{
+    position: relative;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+/* .container .box{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: #ff3;
+    animation: animate 2s linear infinite;
+    animation-duration: 2s;
+    animation-delay: 3s; */
+    /* animation-timing-function: ease; */
+    /* animation-direction: alternate; */
+    /* animation-iteration-count: count(3); */
+
+/* @keyframes animate {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(200px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+} */
+
+ /* #spinner{
+    height: 400px;
+    width: 400px;
+    border: 9px solid orange;
+    border-top-color: blue;
+    border-radius: 50%;
+    animation: spinner 1.5s ease 1s infinite normal;
+}
+@keyframes spinner {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+} */
+  /* #DJ{
+    height: 100vh;
+    width: 100%;
+    animation: DJ 1s ease 100ms infinite alternate;
+ }
+ @keyframes DJ {
+    0%{
+        background-color: red;
+    }
+    10%{
+        background-color: yellow;
+    }
+    20%{
+        background-color: blue;
+    }
+    30%{
+        background-color: green;
+    }
+    40%{
+        background-color: orange;
+    }
+    50%{
+        background-color: purple;
+    }
+    60%{
+        background-color: aqua;
+    }
+    70%{
+        background-color: brown;
+    }
+    80%{
+        background-color: tan;
+    }
+    90%{
+        background-color: pink;
+    }
+    100%{
+        background-color: black;
+    }
+ } */
+  .images{
+    height: 450px;
+    width: 650px;
+    background-color:white;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    display: flex;
+    overflow: hidden;
+
+  }
+    .images img{
+        height: 100%;
+        width: 100%;
+        animation: car 10s ease 1s infinite alternate;
+    }
+    @keyframes car {
+        0%{
+            transform: translateX(0);
+        }
+        12.5%{
+            transform: translateX(0px);
+        }
+        25%{
+            transform: translateX(-100%);
+        }
+        37.5%{
+            transform: translateX(-100%);
+        }
+        50%{
+            transform: translateX(-200%);
+        }
+        62.5%{
+            transform: translateX(-200%);
+        }
+        75%{
+            transform: translateX(-300%);
+        }
+        100%{
+            transform: translateX(-300%);
+        }
+    }

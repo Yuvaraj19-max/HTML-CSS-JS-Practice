@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+
+}
+ body{
+    background-color: red;
+
+    background-color: rgb(0,255,0);
+
+    background-color: rgba(255, 255, 0, 0.529);
+
+    background-color: #ff9;
+ }
